@@ -10,6 +10,8 @@ import aqua_features  # noqa: F401  (needed so joblib can unpickle the custom tr
 warnings.filterwarnings("ignore")
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "stage2_outputs")
+if not os.path.exists(os.path.join(OUT, "arsenic_model.joblib")):
+    OUT = HERE  # fall back to files uploaded at the top level
 
 st.set_page_config(page_title="AquaGuard Lahore", page_icon="💧", layout="wide")
 
