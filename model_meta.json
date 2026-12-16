@@ -1,0 +1,103 @@
+{
+  "features": [
+    "pH",
+    "Turb",
+    "EC",
+    "Ca",
+    "Mg",
+    "Na",
+    "K",
+    "SO4",
+    "Cl",
+    "HCO3",
+    "NO3"
+  ],
+  "units": {
+    "pH": "-",
+    "Turb": "NTU",
+    "EC": "uS/cm",
+    "Ca": "mg/L",
+    "Mg": "mg/L",
+    "Na": "mg/L",
+    "K": "mg/L",
+    "SO4": "mg/L",
+    "Cl": "mg/L",
+    "HCO3": "mg/L",
+    "NO3": "mg/L"
+  },
+  "who_limit_ug_per_L": 10.0,
+  "best_model": "Simple linear (Default)",
+  "uses_hydrochemical_ratios": false,
+  "target_kind": "raw",
+  "nested_cv": {
+    "rmse_model": 11.584031816428197,
+    "rmse_mean_predictor": 11.592980847334116,
+    "skill_pct": 0.0771935279094027,
+    "p_value": 0.8641913902959641,
+    "shuffle_test_p": 0.19801980198019803
+  },
+  "ranking": {
+    "spearman": 0.00965310959800241,
+    "auc_who": 0.5150630832139238
+  },
+  "verdict": "NO USEFUL SKILL",
+  "feature_ranges": {
+    "pH": {
+      "min": 7.0,
+      "median": 8.0,
+      "max": 8.3
+    },
+    "Turb": {
+      "min": 0.0,
+      "median": 0.175,
+      "max": 10.97
+    },
+    "EC": {
+      "min": 263.0,
+      "median": 572.5,
+      "max": 2010.0
+    },
+    "Ca": {
+      "min": 6.2,
+      "median": 33.6,
+      "max": 116.0
+    },
+    "Mg": {
+      "min": 3.8,
+      "median": 15.8,
+      "max": 117.6
+    },
+    "Na": {
+      "min": 0.0,
+      "median": 11.0,
+      "max": 80.0
+    },
+    "K": {
+      "min": 0.5,
+      "median": 3.1,
+      "max": 69.3
+    },
+    "SO4": {
+      "min": 41.0,
+      "median": 116.5,
+      "max": 260.0
+    },
+    "Cl": {
+      "min": 8.0,
+      "median": 27.5,
+      "max": 220.0
+    },
+    "HCO3": {
+      "min": 80.0,
+      "median": 250.0,
+      "max": 792.0
+    },
+    "NO3": {
+      "min": 0.0,
+      "median": 15.6,
+      "max": 38.1
+    }
+  },
+  "sklearn_version": "1.6.1",
+  "citation": "Abbas et al. (2015) PANGAEA https://doi.org/10.1594/PANGAEA.847769 (CC BY 3.0)"
+}
