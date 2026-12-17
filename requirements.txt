@@ -1,4 +1,5 @@
-streamlit
+streamlit==1.41.1
+plotly==5.24.1
 numpy
 pandas
 scipy
